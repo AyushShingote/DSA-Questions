@@ -56,12 +56,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/AyushShingote/DSA-Questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AyushShingote/DSA-Questions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/AyushShingote/DSA-Questions/tree/master/1470-shuffle-the-array) |
+| [1539-kth-missing-positive-number](https://github.com/AyushShingote/DSA-Questions/tree/master/1539-kth-missing-positive-number) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/AyushShingote/DSA-Questions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AyushShingote/DSA-Questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Binary Search
 |  |
 | ------- |
 | [0540-single-element-in-a-sorted-array](https://github.com/AyushShingote/DSA-Questions/tree/master/0540-single-element-in-a-sorted-array) |
+| [1539-kth-missing-positive-number](https://github.com/AyushShingote/DSA-Questions/tree/master/1539-kth-missing-positive-number) |
 ## Sorting
 |  |
 | ------- |
