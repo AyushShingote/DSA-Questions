@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AyushShingote/DSA-Questions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/AyushShingote/DSA-Questions/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AyushShingote/DSA-Questions/tree/master/0540-single-element-in-a-sorted-array) |
+| [0724-find-pivot-index](https://github.com/AyushShingote/DSA-Questions/tree/master/0724-find-pivot-index) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AyushShingote/DSA-Questions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/AyushShingote/DSA-Questions/tree/master/1470-shuffle-the-array) |
 | [1539-kth-missing-positive-number](https://github.com/AyushShingote/DSA-Questions/tree/master/1539-kth-missing-positive-number) |
@@ -105,4 +106,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/AyushShingote/DSA-Questions/tree/master/0303-range-sum-query-immutable) |
+| [0724-find-pivot-index](https://github.com/AyushShingote/DSA-Questions/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
