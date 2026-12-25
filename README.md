@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/AyushShingote/DSA-Questions/tree/master/0020-valid-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/AyushShingote/DSA-Questions/tree/master/1108-defanging-an-ip-address) |
 ## Recursion
 |  |
@@ -107,4 +108,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/AyushShingote/DSA-Questions/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/AyushShingote/DSA-Questions/tree/master/0724-find-pivot-index) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/AyushShingote/DSA-Questions/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/AyushShingote/DSA-Questions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
